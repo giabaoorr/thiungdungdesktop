@@ -1,0 +1,11 @@
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\bin\Debug\QLBanHang.exe.config
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\bin\Debug\QLBanHang.exe
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\bin\Debug\QLBanHang.pdb
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.csproj.AssemblyReference.cache
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.MatHangForm.resources
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.Properties.Resources.resources
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.QLMatHang.resources
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.csproj.GenerateResource.cache
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.csproj.CoreCompileInputs.cache
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.exe
+G:\Other computers\My Laptop\Cong Viec\Cirriculums\LT CSDL\Exams\K47\CuoiKy\DeThi-PTUDDesktop-K47-Ca1\De chan\ThiCTK47-Ca1\QLBanHang\obj\Debug\QLBanHang.pdb
